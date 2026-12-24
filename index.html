@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glass Morphism Digital Clock</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="clock-container">
+        <h1>Digital Clock</h1>
+        <div class="clock">
+            <div class="time">
+                <span id="hours">00</span> :
+                <span id="minutes">00</span> :
+                <span id="seconds">00</span>
+                <span id="ampm">AM</span>
+            </div>
+            <div class="date" id="date">
+                Monday, January 01, 2026
+            </div>
+        </div>
+        <div class="format-toggle">
+            <button id="format12">12 Hour</button>
+            <button id="format24">24 Hour</button>
+        </div>
+        <div class="analog-clock">
+          <div class="hand hour-hand" id="hour-hand"></div>
+          <div class="hand minute-hand" id="minute-hand"></div>
+          <div class="hand second-hand" id="second-hand"></div>
+          <div class="center-dot"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
